@@ -1,7 +1,63 @@
-<div align="center"> <img src="https://www.gitskins.com/api/readme-reference/hero?username=anandhu0724&theme=neon&role=Frontend%20%26%20Full-Stack%20Engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Anandhu Krishnan - Frontend and Full-Stack Engineer" /> <br/> <a href="https://github.com/DenverCoder1/readme-typing-svg"> <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=7DF9FF&center=true&vCenter=true&width=920&height=64&lines=Frontend+%26+Full-Stack+Engineer;CSE+Undergrad+%40+MBCCET%2C+Kuttikkanam;TypeScript+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+Web;Building+Useful+Tools+%26+Community+Tech+%F0%9F%9A%80" alt="Typing intro" /> </a> <br/>
+<div align="center">
 
-<a href="https://www.linkedin.com/in/anandhu0724"><img src="https://img.shields.io/badge/LinkedIn-Anandhu0724-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0d1117" alt="LinkedIn" /></a> <a href="https://medium.com/@ananthuk012"><img src="https://img.shields.io/badge/Medium-ananthuk012-12100E?style=for-the-badge&logo=medium&labelColor=0d1117" alt="Medium" /></a> <a href="https://x.com/ananthuk012"><img src="https://img.shields.io/badge/X-@ananthuk012-000000?style=for-the-badge&logo=x&labelColor=0d1117" alt="X" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,100:fbc2eb&height=220&section=header&text=Hi%2C%20I'm%20Anandhu%20Krishnan&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Header banner" />
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A18CD1&center=true&vCenter=true&width=500&lines=Frontend+%26+Full-Stack+Developer;CSE+Student+%40+MBCCET;Campus+Innovation+Leader;Digital+Creator" alt="Typing animation" />
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnandhu0724&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=7B5CFF&labelColor=0d1117" alt="Public repositories" /> <img src="https://img.shields.io/github/followers/Anandhu0724?label=Followers&style=for-the-badge&color=00FFA3&labelColor=0d1117" alt="Followers" /> <img src="https://img.shields.io/badge/Status-Building_in_Public-38BDF8?style=for-the-badge&labelColor=0d1117" alt="Building in public" /> </div> <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anandhu0724&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div> <h2 align="center">👋 About Me</h2> <p align="center"> I'm a <b>Computer Science Engineering student</b> at Mar Baselios Christian College of Engineering and Technology (MBCCET), Kuttikkanam, a <b>campus innovation leader</b>, and a <b>digital creator</b>.<br/> I build clean, fast web interfaces and the backends behind them, and I like turning rough ideas into tools people actually use. </p> <table align="center"> <tr><td>🔭 <b>Currently building</b></td><td>TODO: your current project</td></tr> <tr><td>🌱 <b>Currently learning</b></td><td>TODO: e.g. Next.js, system design, testing</td></tr> <tr><td>🤝 <b>Open to</b></td><td>Internships, open-source contributions, web project collaborations</td></tr> <tr><td>✍️ <b>Writing</b></td><td><a href="https://medium.com/@ananthuk012">Medium</a></td></tr> <tr><td>📍 <b>Based in</b></td><td>Idukki, Kerala, India</td></tr> </table> <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anandhu0724&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div> <h2 align="center">🛠️ Tech Stack</h2> <p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,python&theme=dark" alt="Languages and frameworks" /> <br/> <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Tools" /> </p> <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anandhu0724&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div> <h2 align="center">🚀 Featured Projects</h2> <table align="center"> <tr> <th>Project</th> <th>What it does</th> <th>Stack</th> <th>Links</th> </tr> <tr> <td><b>nasa-kindergarden</b></td> <td>TODO: one-line description</td> <td>TypeScript</td> <td><a href="https://github.com/Anandhu0724/nasa-kindergarden">Code</a></td> </tr> <tr> <td><b>Calculator</b></td> <td>TODO: one-line description</td> <td>HTML · CSS · JavaScript</td> <td><a href="https://github.com/Anandhu0724/Calculator">Code</a></td> </tr> </table> <p align="center">More work on the <a href="https://github.com/Anandhu0724?tab=repositories">repositories tab</a>.</p> <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anandhu0724&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div> <h2 align="center">📊 GitHub Activity</h2> <p align="center"> <img src="https://ghchart.rshah.org/7B5CFF/Anandhu0724" width="100%" alt="Contribution graph" /> </p> <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anandhu0724&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div> <h2 align="center">🤝 Let's Connect</h2> <p align="center"> Happy to talk about web development, student tech communities, or a project idea.<br/> Best way to reach me: <a href="https://www.linkedin.com/in/anandhu0724">LinkedIn</a>. </p>
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-a18cd1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandhu0724)
+[![Medium](https://img.shields.io/badge/Medium-b79bd9?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ananthuk012)
+[![X](https://img.shields.io/badge/X-c9a6e0?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ananthuk012)
+[![Instagram](https://img.shields.io/badge/Instagram-e0b0e6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the_frenziedsage/)
+
+</div>
+
+---
+
+### 🌸 About me
+
+```yaml
+name: Anandhu Krishnan
+location: Idukki, Kerala, India
+role: Computer Science Engineering student
+college: Mar Baselios Christian College of Engineering and Technology
+i_am_also: [Campus innovation leader, Digital creator]
+open_to: [Internships, Open source, Web collaborations]
+motto: Hungry for knowledge and experience 🥣
+```
+
+---
+
+<div align="center">
+
+### 🛠️ Tech stack
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,python,git,github,vscode,figma&perline=6" alt="Tech stack icons" />
+
+---
+
+### 📊 GitHub stats
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Anandhu0724&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anandhu0724&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Anandhu0724&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+---
+
+### ✨ Featured projects
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**Windows Edition: TOM**](https://github.com/Anandhu0724/Windows-Edition-TOM-the-CAT) | Team project for Useless Project 3.0; I worked on UI design and backend | Team Kalamadanzz |
+| [**nasa-kindergarden**](https://github.com/Anandhu0724/nasa-kindergarden) | Take a look at the code | TypeScript |
+| [**Calculator**](https://github.com/Anandhu0724/Calculator) | A calculator for the web | HTML |
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Anandhu0724&color=a18cd1&style=flat-square&label=Profile+views" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,100:fbc2eb&height=120&section=footer" width="100%" alt="Footer wave" />
+
+</div>
